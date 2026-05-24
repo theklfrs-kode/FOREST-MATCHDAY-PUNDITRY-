@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forest Pun Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>FOREST PUN GENERATOR</h1>
+        <p>Random pun topics for Nottingham Forest legends.</p>
+    </header>
+
+    <main>
+
+        <div class="button-wrap">
+            <button id="generateBtn">
+                <div class="tree">🌳</div>
+            </button>
+        </div>
+
+        <section class="card current-card">
+            <h2>Current Topic</h2>
+            <div id="playerName" class="player"></div>
+            <div id="topicName" class="topic"></div>
+            <div id="examplePun" class="example"></div>
+        </section>
+
+        <section class="card">
+            <h2>Save Your Best Pun</h2>
+            <textarea id="userPun" placeholder="Type your masterpiece here..."></textarea>
+            <button class="secondary" id="savePunBtn">SAVE PUN</button>
+        </section>
+
+        <section class="card">
+            <h2>Archive</h2>
+            <div id="archive"></div>
+        </section>
+
+        <section class="card">
+            <h2>Previous Topics</h2>
+            <ul id="history"></ul>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
